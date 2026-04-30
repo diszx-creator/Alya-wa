@@ -4611,7 +4611,7 @@ function startAutoGiveaway(alya) {
 if (isAutoAiPc && !isCmd && budy.toLowerCase().startsWith('ai ')) {
     try {
         let tanya = budy.slice(3)
-        let res = await fetchJson(`https://api.siputzx.my.id/api/ai/gpt3?prompt=${encodeURIComponent(tanya)}`)
+        let res = await fetchJson ('https://api.zenzxx.my.id/api/ai/copilotai?message=${encodeURIComponent(finalMessage)}')
         if (res.status) reply(res.data)
     } catch (e) {
         console.log(e)
